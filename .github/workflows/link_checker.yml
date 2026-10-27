@@ -15,9 +15,6 @@ on:
         required: false
         type: boolean
         default: false
-  schedule:
-    # Run full external link check weekly on Mondays at 08:00 UTC
-    - cron: '0 8 * * 1'
 
 permissions:
   contents: read
